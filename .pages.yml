@@ -1,0 +1,143 @@
+media:
+  input: assets/images
+  output: /assets/images
+
+content:
+  - name: site
+    label: Website-Inhalte
+    type: file
+    path: _data/site.yml
+    fields:
+      - name: page_title
+        label: Seitentitel
+        type: string
+      - name: meta_description
+        label: Kurzbeschreibung
+        type: text
+      - name: hero_eyebrow
+        label: Startseiten-Zeile
+        type: string
+      - name: hero_line_1
+        label: Titelzeile 1
+        type: string
+      - name: hero_highlight
+        label: Titelzeile farbig
+        type: string
+      - name: hero_line_3
+        label: Titelzeile 3
+        type: string
+      - name: hero_text
+        label: Startseiten-Text
+        type: text
+      - name: hero_team_button
+        label: Startseiten-Schaltfläche Team
+        type: string
+      - name: hero_sponsor_button
+        label: Startseiten-Schaltfläche Sponsoring
+        type: string
+      - name: team_eyebrow
+        label: Team-Zeile
+        type: string
+      - name: team_title
+        label: Team-Überschrift
+        type: string
+      - name: team_text
+        label: Team-Beschreibung
+        type: text
+      - name: team_photo
+        label: Mannschaftsfoto
+        type: image
+      - name: team_photo_alt
+        label: Bildbeschreibung
+        type: string
+      - name: team_photo_title
+        label: Platzhalter-Überschrift fürs Foto
+        type: string
+      - name: team_photo_hint
+        label: Platzhalter-Text fürs Foto
+        type: text
+      - name: sport_eyebrow
+        label: Darts-Zeile
+        type: string
+      - name: sport_title
+        label: Darts-Überschrift
+        type: string
+      - name: sport_text
+        label: Darts-Beschreibung
+        type: text
+      - name: sport_card_1_title
+        label: Karte 1 Überschrift
+        type: string
+      - name: sport_card_1_text
+        label: Karte 1 Text
+        type: text
+      - name: sport_card_2_title
+        label: Karte 2 Überschrift
+        type: string
+      - name: sport_card_2_text
+        label: Karte 2 Text
+        type: text
+      - name: sport_card_3_title
+        label: Karte 3 Überschrift
+        type: string
+      - name: sport_card_3_text
+        label: Karte 3 Text
+        type: text
+      - name: news_eyebrow
+        label: Aktuelles-Zeile
+        type: string
+      - name: news_title
+        label: Aktuelles-Überschrift
+        type: string
+      - name: news_text
+        label: Aktuelles-Beschreibung
+        type: text
+      - name: news_event_title
+        label: Spielplan-Überschrift
+        type: string
+      - name: news_event_text
+        label: Spielplan-Text
+        type: text
+      - name: sponsor_eyebrow
+        label: Sponsoring-Zeile
+        type: string
+      - name: sponsor_title
+        label: Sponsoring-Überschrift
+        type: string
+      - name: sponsor_text
+        label: Sponsoring-Beschreibung
+        type: text
+      - name: sponsor_button
+        label: Sponsoring-Schaltfläche
+        type: string
+      - name: contact_eyebrow
+        label: Kontakt-Zeile
+        type: string
+      - name: contact_title
+        label: Kontakt-Überschrift
+        type: string
+      - name: contact_text
+        label: Kontakt-Beschreibung
+        type: text
+      - name: contact_name
+        label: Mannschaftsname
+        type: string
+      - name: contact_city
+        label: Ort
+        type: string
+      - name: contact_email
+        label: E-Mail-Adresse
+        type: string
+      - name: training_place
+        label: Trainingsort
+        type: string
+      - name: training_times
+        label: Trainingszeiten
+        type: string
+      - name: imprint_url
+        label: Impressum-Link
+        type: string
+      - name: privacy_url
+        label: Datenschutz-Link
+        type: string
+

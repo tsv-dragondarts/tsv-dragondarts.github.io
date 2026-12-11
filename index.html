@@ -1,12 +1,14 @@
+---
+---
 <!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111827">
-  <meta name="description" content="TSV Dragondarts aus Salzgitter – Darts, Teamgeist und Leidenschaft.">
+  <meta name="description" content="{{ site.data.site.meta_description }}">
   <link rel="canonical" href="https://tsv-dragondarts.de/">
-  <title>TSV Dragondarts | Salzgitter</title>
+  <title>{{ site.data.site.page_title }}</title>
   <style>
     :root{--ink:#f7f7fb;--muted:#c1c5d0;--bg:#0d1018;--panel:#171b26;--accent:#f3a712;--red:#e43d35;--line:#313746}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
@@ -22,6 +24,7 @@
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}.card h3{margin:4px 0 8px}.card p{color:var(--muted);margin:0}.icon{font-size:1.6rem}
     .split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}.dark{background:#121621}.callout{border-left:4px solid var(--accent);padding:4px 0 4px 22px;color:var(--muted);font-size:1.1rem}
     .placeholder{border:1px dashed #626a7b;border-radius:12px;padding:26px;color:#c1c5d0;background:#ffffff05}
+    .team-photo{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
     .sponsor{background:linear-gradient(110deg,#3b2510,#1b1b22);border:1px solid #9c6a19;border-radius:16px;padding:34px}
     footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:.92rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     @media(max-width:720px){nav{gap:12px}nav a{font-size:.82rem}.nav{height:68px}.grid,.split{grid-template-columns:1fr}.hero{min-height:610px}section{padding:62px 0}}
@@ -32,19 +35,30 @@
 <header><div class="wrap nav"><a class="brand" href="#start">TSV <span>DRAGONDARTS</span></a><nav aria-label="Hauptnavigation"><a href="#team">Das Team</a><a href="#sport">Darts</a><a href="#sponsoring">Sponsoring</a><a href="#kontakt">Kontakt</a></nav></div></header>
 <main>
 <section class="hero" id="start"><div class="wrap">
-  <div class="eyebrow">Darts aus Salzgitter</div>
-  <h1>Präzision.<br><em>Teamgeist.</em><br>Dragondarts.</h1>
-  <p>Wir sind die TSV Dragondarts. Mit Leidenschaft für den Dartsport, Freude am gemeinsamen Training und dem Ehrgeiz, uns als Team weiterzuentwickeln.</p>
-  <div class="actions"><a class="button" href="#team">Lernt uns kennen</a><a class="button outline" href="#sponsoring">Sponsor werden</a></div>
+  <div class="eyebrow">{{ site.data.site.hero_eyebrow }}</div>
+  <h1>{{ site.data.site.hero_line_1 }}<br><em>{{ site.data.site.hero_highlight }}</em><br>{{ site.data.site.hero_line_3 }}</h1>
+  <p>{{ site.data.site.hero_text }}</p>
+  <div class="actions"><a class="button" href="#team">{{ site.data.site.hero_team_button }}</a><a class="button outline" href="#sponsoring">{{ site.data.site.hero_sponsor_button }}</a></div>
 </div></section>
-<section id="team"><div class="wrap split"><div><div class="eyebrow">Ein Team, ein Ziel</div><h2 class="section-title">Gemeinsam ans Oche.</h2><p class="lead">Bei den TSV Dragondarts treffen Konzentration und sportlicher Ehrgeiz auf Zusammenhalt und gute Stimmung. Ob im Training oder im Wettkampf: Wir stehen füreinander ein und feiern jeden gelungenen Wurf gemeinsam.</p></div><div class="placeholder"><strong>Hier ist Platz für euer Teamfoto</strong><br>Ein Mannschaftsbild macht die Startseite gleich persönlicher.</div></div></section>
-<section class="dark" id="sport"><div class="wrap"><div class="eyebrow">Unser Sport</div><h2 class="section-title">Mehr als nur ein guter Wurf.</h2><p class="lead">Darts verlangt Ruhe, Präzision und Übung. Für uns gehört genauso dazu, gemeinsam besser zu werden und den Sport in Salzgitter mit Leben zu füllen.</p><div class="grid"><article class="card"><div class="icon">🎯</div><h3>Mit Leidenschaft</h3><p>Wir lieben die Herausforderung am Board und arbeiten gemeinsam an unserem Spiel.</p></article><article class="card"><div class="icon">🤝</div><h3>Als Mannschaft</h3><p>Respekt, Zusammenhalt und Fairplay gehören für uns bei jedem Spiel dazu.</p></article><article class="card"><div class="icon">🐉</div><h3>Aus Salzgitter</h3><p>Wir sind stolz auf unser Team und freuen uns über neue Gesichter und Unterstützer.</p></article></div></div></section>
-<section><div class="wrap split"><div><div class="eyebrow">Aktuelles</div><h2 class="section-title">Neuigkeiten vom Team</h2><p class="lead">Hier könnt ihr bald Spieltermine, Ergebnisse und Nachrichten aus der Mannschaft teilen.</p></div><div class="placeholder"><strong>Spielplan &amp; Ergebnisse</strong><br>[Hier Spieltermine oder das nächste Heimspiel eintragen.]</div></div></section>
-<section id="sponsoring" class="dark"><div class="wrap"><div class="sponsor"><div class="eyebrow">Gemeinsam unterstützen</div><h2 class="section-title">Trefft mit uns ins Schwarze.</h2><p class="lead">Wir suchen Partner, die die TSV Dragondarts unterstützen und den Dartsport in Salzgitter fördern möchten. Als Sponsor helft ihr uns zum Beispiel bei Ausrüstung, Trikots und der Teilnahme am Spielbetrieb. Wir freuen uns darauf, gemeinsam eine passende Partnerschaft zu gestalten.</p><a class="button" href="#kontakt">Sponsoring anfragen</a></div></div></section>
-<section id="kontakt"><div class="wrap split"><div><div class="eyebrow">Kontakt</div><h2 class="section-title">Lust auf Darts?</h2><p class="lead">Du möchtest bei uns reinschnuppern oder die Mannschaft als Sponsor unterstützen? Schreib uns – wir freuen uns auf deine Nachricht.</p></div><div class="placeholder"><strong>TSV Dragondarts</strong><br>Salzgitter<br><br>Kontakt: [E-Mail-Adresse oder Ansprechpartner ergänzen]<br>Trainingsort: [Trainingsort ergänzen]</div></div></section>
+<section id="team"><div class="wrap split"><div><div class="eyebrow">{{ site.data.site.team_eyebrow }}</div><h2 class="section-title">{{ site.data.site.team_title }}</h2><p class="lead">{{ site.data.site.team_text }}</p></div><div>
+{% if site.data.site.team_photo and site.data.site.team_photo != "" %}
+<img class="team-photo" src="{{ site.data.site.team_photo }}" alt="{{ site.data.site.team_photo_alt }}">
+{% else %}
+<div class="placeholder"><strong>{{ site.data.site.team_photo_title }}</strong><br>{{ site.data.site.team_photo_hint }}</div>
+{% endif %}
+</div></div></section>
+<section class="dark" id="sport"><div class="wrap"><div class="eyebrow">{{ site.data.site.sport_eyebrow }}</div><h2 class="section-title">{{ site.data.site.sport_title }}</h2><p class="lead">{{ site.data.site.sport_text }}</p><div class="grid">
+<article class="card"><div class="icon">🎯</div><h3>{{ site.data.site.sport_card_1_title }}</h3><p>{{ site.data.site.sport_card_1_text }}</p></article>
+<article class="card"><div class="icon">🤝</div><h3>{{ site.data.site.sport_card_2_title }}</h3><p>{{ site.data.site.sport_card_2_text }}</p></article>
+<article class="card"><div class="icon">🐉</div><h3>{{ site.data.site.sport_card_3_title }}</h3><p>{{ site.data.site.sport_card_3_text }}</p></article>
+</div></div></section>
+<section><div class="wrap split"><div><div class="eyebrow">{{ site.data.site.news_eyebrow }}</div><h2 class="section-title">{{ site.data.site.news_title }}</h2><p class="lead">{{ site.data.site.news_text }}</p></div><div class="placeholder"><strong>{{ site.data.site.news_event_title }}</strong><br>{{ site.data.site.news_event_text }}</div></div></section>
+<section id="sponsoring" class="dark"><div class="wrap"><div class="sponsor"><div class="eyebrow">{{ site.data.site.sponsor_eyebrow }}</div><h2 class="section-title">{{ site.data.site.sponsor_title }}</h2><p class="lead">{{ site.data.site.sponsor_text }}</p><a class="button" href="#kontakt">{{ site.data.site.sponsor_button }}</a></div></div></section>
+<section id="kontakt"><div class="wrap split"><div><div class="eyebrow">{{ site.data.site.contact_eyebrow }}</div><h2 class="section-title">{{ site.data.site.contact_title }}</h2><p class="lead">{{ site.data.site.contact_text }}</p></div><div class="placeholder"><strong>{{ site.data.site.contact_name }}</strong><br>{{ site.data.site.contact_city }}<br><br>
+{% if site.data.site.contact_email and site.data.site.contact_email != "E-Mail-Adresse ergänzen" %}Kontakt: <a href="mailto:{{ site.data.site.contact_email }}">{{ site.data.site.contact_email }}</a><br>{% else %}Kontakt: {{ site.data.site.contact_email }}<br>{% endif %}
+Trainingsort: {{ site.data.site.training_place }}<br>Trainingszeiten: {{ site.data.site.training_times }}
+</div></div></section>
 </main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> TSV Dragondarts · Salzgitter</span><span><a href="https://tsv-dragondarts.de/">tsv-dragondarts.de</a> · <a href="[Link zum Impressum]">Impressum</a> · <a href="[Link zum Datenschutz]">Datenschutz</a></span></div></footer>
+<footer><div class="wrap foot"><span>© <span id="year"></span> {{ site.data.site.contact_name }} · {{ site.data.site.contact_city }}</span><span><a href="https://tsv-dragondarts.de/">tsv-dragondarts.de</a> · <a href="{{ site.data.site.imprint_url }}">Impressum</a> · <a href="{{ site.data.site.privacy_url }}">Datenschutz</a></span></div></footer>
 <script>document.getElementById("year").textContent=new Date().getFullYear()</script>
 </body></html>
-
-
